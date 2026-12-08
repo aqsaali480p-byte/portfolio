@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" role="img" aria-label="Fashion collection illustration">
+<defs><linearGradient id="z" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f4ecdf"/><stop offset="1" stop-color="#e9d6b6"/></linearGradient></defs>
+<rect width="640" height="400" fill="url(#z)"/>
+<rect x="50" y="86" width="540" height="10" rx="5" fill="#3a2b25"/>
+<g stroke="#3a2b25" stroke-width="4" fill="none" stroke-linecap="round"><path d="M130 96 v-18 a10 10 0 1 1 10 10"/><path d="M320 96 v-18 a10 10 0 1 1 10 10"/><path d="M510 96 v-18 a10 10 0 1 1 10 10"/></g>
+<g transform="translate(75 104)"><path d="M55 0 L30 30 L45 60 L5 250 H105 L65 60 L80 30Z" fill="#b84a30"/><path d="M45 60 H65" stroke="#fff" stroke-width="3" opacity=".5"/><path d="M20 140 H90" stroke="#fff" stroke-width="3" opacity=".25"/></g>
+<g transform="translate(265 104)"><path d="M55 0 L35 24 L40 64 L20 120 L0 250 H110 L90 120 L70 64 L75 24Z" fill="#2f4a6b"/><path d="M40 64 H70" stroke="#fff" stroke-width="3" opacity=".5"/><circle cx="55" cy="150" r="5" fill="#f3cf9d"/><circle cx="55" cy="175" r="5" fill="#f3cf9d"/></g>
+<g transform="translate(455 104)"><path d="M55 0 L28 28 L40 66 L0 250 H110 L70 66 L82 28Z" fill="#6b8f5a"/><path d="M40 66 H70" stroke="#fff" stroke-width="3" opacity=".5"/><path d="M12 200 H98" stroke="#fff" stroke-width="3" opacity=".25"/></g>
+<rect x="60" y="350" width="520" height="10" rx="5" fill="#3a2b25" opacity=".15"/>
+<g fill="#c4553a" opacity=".85"><circle cx="590" cy="50" r="7"/><circle cx="40" cy="40" r="5"/></g>
+</svg>

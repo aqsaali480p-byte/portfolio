@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aqsa Ali | Web Developer &amp; Freelancer</title>
+<meta name="description" content="Portfolio of Aqsa Ali: BS Software Engineering student, web developer and freelancer.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230a0a0a'/%3E%3Ctext x='32' y='43' font-size='34' text-anchor='middle' fill='white' font-family='Georgia' font-weight='700'%3EA%3C/text%3E%3C/svg%3E">
+<script>try{var t=localStorage.getItem('theme');if(!t)t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';document.documentElement.setAttribute('data-theme',t)}catch(e){document.documentElement.setAttribute('data-theme','light')}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/css/bootstrap.min.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-icons/1.11.3/font/bootstrap-icons.min.css">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="loader"><div class="ld"><div class="ring"></div>Aqsa Ali</div></div>
+<div id="progress"></div>
+<div id="wipe"></div>
+
+<nav class="navbar navbar-expand-lg sticky-top">
+  <div class="container">
+    <a class="navbar-brand" href="#home"><span class="mark"><i class="bi bi-code-slash"></i></span>Aqsa Ali</a>
+    <div class="d-flex align-items-center gap-2 order-lg-last ms-auto ms-lg-3">
+      <button class="theme-btn" id="theme" type="button" aria-label="Switch light and dark mode"><i class="bi bi-moon-stars"></i></button>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Toggle menu"><span class="navbar-toggler-icon"></span></button>
+    </div>
+    <div class="collapse navbar-collapse" id="menu">
+      <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-1">
+        <li class="nav-item"><a class="nav-link" data-page="home" href="#home">Home</a></li>
+        <li class="nav-item dropdown nav-group"><a class="nav-link dropdown-toggle" href="#about" role="button" data-bs-toggle="dropdown" aria-expanded="false">About <i class="bi bi-chevron-down small"></i></a>
+          <ul class="dropdown-menu"><li><a class="dropdown-item" data-page="about" href="#about">About me</a></li><li><a class="dropdown-item" data-page="education" href="#education">Education</a></li><li><a class="dropdown-item" data-page="skills" href="#skills">Skills</a></li></ul></li>
+        <li class="nav-item dropdown nav-group"><a class="nav-link dropdown-toggle" href="#services" role="button" data-bs-toggle="dropdown" aria-expanded="false">Services <i class="bi bi-chevron-down small"></i></a>
+          <ul class="dropdown-menu"><li><a class="dropdown-item" data-page="services" href="#services">All services</a></li><li><a class="dropdown-item" data-page="web-development" href="#web-development">Web development</a></li><li><a class="dropdown-item" data-page="process" href="#process">How I work</a></li><li><a class="dropdown-item" data-page="faq" href="#faq">FAQ</a></li></ul></li>
+        <li class="nav-item dropdown nav-group"><a class="nav-link dropdown-toggle" href="#projects" role="button" data-bs-toggle="dropdown" aria-expanded="false">Projects <i class="bi bi-chevron-down small"></i></a>
+          <ul class="dropdown-menu"><li><a class="dropdown-item" data-page="projects" href="#projects">All projects</a></li><li><a class="dropdown-item" data-page="project-arsha" href="#project-arsha">ARSHA</a></li><li><a class="dropdown-item" data-page="project-kisan-direct" href="#project-kisan-direct">Kisan Direct App</a></li><li><a class="dropdown-item" data-page="project-aqsa-store" href="#project-aqsa-store">Aqsa Store</a></li><li><a class="dropdown-item" data-page="project-zulfiqar-tube-well" href="#project-zulfiqar-tube-well">Zulfiqar Ali Tube Well</a></li><li><a class="dropdown-item" data-page="project-zara-collection" href="#project-zara-collection">Zara Collection</a></li></ul></li>
+        <li class="nav-item"><a class="nav-link" data-page="resume" href="#resume">Resume</a></li>
+        <li class="nav-item ms-lg-2 mt-2 mt-lg-0"><a class="btn btn-warm btn-sm" data-page="contact" href="#contact">Contact me</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<main>
+
+<!-- ===== 1. HOME ===== -->
+<div class="page" id="page-home" data-title="Home">
+  <header class="hero">
+    <div class="blob b1"></div><div class="blob b2"></div>
+    <div class="container"><div class="row align-items-center g-5">
+      <div class="col-lg-7">
+        <span class="pill"><span class="dot"></span> Available for freelance work</span>
+        <h1>Hi, I'm <span class="grad">Aqsa Ali</span></h1>
+        <div class="typed-line">I'm a <b id="typed"></b><span class="caret"></span></div>
+        <p class="lead">BS Software Engineering student at IUB. I build clean, fast and responsive websites for people and small businesses.</p>
+        <div class="d-flex flex-wrap gap-3">
+          <a class="btn btn-warm" href="#projects">See my work <i class="bi bi-arrow-right ms-1"></i></a>
+          <a class="btn btn-outline-warm" href="#contact">Hire me</a>
+        </div>
+        <div class="socials mt-4"><a href="https://github.com/aqsaali480p-byte" target="_blank" rel="noopener" aria-label="GitHub"><i class="bi bi-github"></i></a><a href="https://www.linkedin.com/in/aqsa-ali-ba0b52363/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a><a href="#contact" aria-label="Email"><i class="bi bi-envelope"></i></a></div>
+      </div>
+      <div class="col-lg-5">
+        <div class="photo-wrap">
+          <img class="avatar" src="img/aqsa.jpg" alt="Photo of Aqsa Ali" width="340" height="340">
+          <div class="chip-f c1"><i class="bi bi-filetype-html"></i>HTML5</div>
+          <div class="chip-f c2"><i class="bi bi-bootstrap"></i>Bootstrap 5</div>
+          <div class="chip-f c3"><i class="bi bi-filetype-js"></i>JavaScript</div>
+        </div>
+      </div>
+    </div></div>
+  </header>
+
+  <div class="marquee"><div class="mq-track"><span><i class="bi bi-filetype-html"></i>HTML5</span><span><i class="bi bi-filetype-css"></i>CSS3</span><span><i class="bi bi-bootstrap"></i>Bootstrap 5</span><span><i class="bi bi-filetype-js"></i>JavaScript</span><span><i class="bi bi-git"></i>Git</span><span><i class="bi bi-github"></i>GitHub</span><span><i class="bi bi-code-square"></i>VS Code</span><span><i class="bi bi-phone"></i>Responsive design</span><span><i class="bi bi-filetype-html"></i>HTML5</span><span><i class="bi bi-filetype-css"></i>CSS3</span><span><i class="bi bi-bootstrap"></i>Bootstrap 5</span><span><i class="bi bi-filetype-js"></i>JavaScript</span><span><i class="bi bi-git"></i>Git</span><span><i class="bi bi-github"></i>GitHub</span><span><i class="bi bi-code-square"></i>VS Code</span><span><i class="bi bi-phone"></i>Responsive design</span></div></div>
+
+  <section class="block">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-6 col-md-3 rv" data-a="up"><div class="stat"><div class="n"><span class="count" data-to="5">0</span>+</div><div class="l">Projects</div></div></div>
+        <div class="col-6 col-md-3 rv" data-a="up" style="--d:.1s"><div class="stat"><div class="n"><span class="count" data-to="1">0</span></div><div class="l">Internship</div></div></div>
+        <div class="col-6 col-md-3 rv" data-a="up" style="--d:.2s"><div class="stat"><div class="n"><span class="count" data-to="4">0</span></div><div class="l">Core technologies</div></div></div>
+        <div class="col-6 col-md-3 rv" data-a="up" style="--d:.3s"><div class="stat"><div class="n"><span class="count" data-to="3">0</span><sup style="font-size:18px">rd</sup></div><div class="l">Year, BS Software Eng.</div></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block alt">
+    <div class="container">
+      <span class="eyebrow rv" data-a="up">What I do</span>
+      <h2 class="h2 rv" data-a="up">Websites for people and small businesses</h2>
+      <p class="sub rv" data-a="up">Three ways I can help you get online.</p>
+      <div class="row g-4">
+        <div class="col-md-4 rv" data-a="up"><div class="card hov tilt h-100"><div class="card-body"><div class="ic"><i class="bi bi-person-badge"></i></div><h3>Portfolio &amp; personal sites</h3><p>Show your work and who you are with a site you can share with one link.</p><p class="mt-3"><a class="link-arrow" href="#services">All services →</a></p></div></div></div>
+        <div class="col-md-4 rv" data-a="up" style="--d:.1s"><div class="card hov tilt h-100"><div class="card-body"><div class="ic"><i class="bi bi-shop"></i></div><h3>Small business sites</h3><p>Clear pages for your services and contact details, so customers can find you.</p><p class="mt-3"><a class="link-arrow" href="#web-development">Web development →</a></p></div></div></div>
+        <div class="col-md-4 rv" data-a="up" style="--d:.2s"><div class="card hov tilt h-100"><div class="card-body"><div class="ic"><i class="bi bi-tools"></i></div><h3>Fixes &amp; updates</h3><p>Already have a site? I'll tidy it up, fix problems and keep it fresh.</p><p class="mt-3"><a class="link-arrow" href="#process">How I work →</a></p></div></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block">
+    <div class="container">
+      <div class="d-flex justify-content-between align-items-end flex-wrap gap-2">
+        <div><span class="eyebrow rv" data-a="up">Selected work</span><h2 class="h2 rv" data-a="up">Featured projects</h2></div>
+        <a class="link-arrow mb-3" href="#projects">View all projects →</a>
+      </div>
+      <p class="sub">A few of the things I've built.</p>
+      <div class="row g-4"><div class="col-md-6 pcol" data-cat="web"><a class="proj rv" data-a="up" style="--d:0.0s" href="#project-arsha"><div class="card hov tilt"><div class="shot"><img src="img/arsha.svg" alt="ARSHA – Business Solutions preview" loading="lazy"><div class="over">View project <i class="bi bi-arrow-right ms-2"></i></div></div><div class="card-body"><span class="tag">Live website</span><h3>ARSHA – Business Solutions</h3><p>A business solutions website built with Bootstrap 5, live on the web.</p></div></div></a></div><div class="col-md-6 pcol" data-cat="app"><a class="proj rv" data-a="up" style="--d:0.08s" href="#project-kisan-direct"><div class="card hov tilt"><div class="shot"><img src="img/kisan.svg" alt="Kisan Direct App preview" loading="lazy"><div class="over">View project <i class="bi bi-arrow-right ms-2"></i></div></div><div class="card-body"><span class="tag">App</span><h3>Kisan Direct App</h3><p>An app that connects farmers directly with buyers.</p></div></div></a></div><div class="col-md-6 pcol" data-cat="web"><a class="proj rv" data-a="up" style="--d:0.16s" href="#project-aqsa-store"><div class="card hov tilt"><div class="shot"><img src="img/store.svg" alt="Aqsa Store preview" loading="lazy"><div class="over">View project <i class="bi bi-arrow-right ms-2"></i></div></div><div class="card-body"><span class="tag">Online store</span><h3>Aqsa Store</h3><p>An online store website that shows products clearly and is easy to browse.</p></div></div></a></div><div class="col-md-6 pcol" data-cat="business"><a class="proj rv" data-a="up" style="--d:0.24s" href="#project-zulfiqar-tube-well"><div class="card hov tilt"><div class="shot"><img src="img/tubewell.svg" alt="Zulfiqar Ali Tube Well Boring preview" loading="lazy"><div class="over">View project <i class="bi bi-arrow-right ms-2"></i></div></div><div class="card-body"><span class="tag">Business</span><h3>Zulfiqar Ali Tube Well Boring</h3><p>A business website for a tube well boring business, with clear details and contact.</p></div></div></a></div></div>
+    </div>
+  </section>
+
+  <section class="block pt-0"><div class="container"><div class="cta rv" data-a="zoom">
+    <h2>Have a website idea?</h2><p>Tell me what you need and I'll get back to you with the next steps.</p><a class="btn" href="#contact">Start a conversation</a>
+  </div></div></section>
+</div>
+
+<!-- ===== 2. ABOUT ===== -->
+<div class="page" id="page-about" data-title="About me" hidden>
+  <div class="page-head"><div class="container"><div class="crumbs"><a href="#home">Home</a><span>/</span>About</div><h1 class="rv in" data-a="up">About me</h1><p>A little about who's behind the screen.</p></div></div>
+  <section class="block"><div class="container"><div class="row g-5 align-items-center">
+    <div class="col-md-4 d-flex justify-content-center rv" data-a="left"><div class="photo-wrap" style="width:min(300px,80vw)"><img class="avatar" src="img/aqsa.jpg" alt="Photo of Aqsa Ali" width="300" height="300"></div></div>
+    <div class="col-md-8 rv" data-a="right">
+      <span class="eyebrow">Hello</span><h2 class="h2">I'm Aqsa Ali</h2>
+      <p>I'm a third-year BS Software Engineering student at the Islamia University of Bahawalpur (IUB), and I love web development. I build websites for people and small businesses as a freelancer, and I'm always learning something new to make my work better.</p>
+      <p>I care about websites that are simple, quick to load and comfortable on every device, from phones to big screens.</p>
+      <div class="d-flex flex-wrap gap-3 mt-4"><a class="btn btn-warm" href="#resume">View my resume</a><a class="btn btn-outline-warm" href="#contact">Get in touch</a></div>
+    </div>
+  </div></div></section>
+  <section class="block alt"><div class="container">
+    <span class="eyebrow">What I care about</span><h2 class="h2">My values</h2><p class="sub">The way I like to work.</p>
+    <div class="row g-4">
+      <div class="col-md-4 rv" data-a="up"><div class="card tilt h-100"><div class="card-body"><div class="ic"><i class="bi bi-chat-dots"></i></div><h3>Clear communication</h3><p>You'll always know what I'm working on and what comes next.</p></div></div></div>
+      <div class="col-md-4 rv" data-a="up" style="--d:.1s"><div class="card tilt h-100"><div class="card-body"><div class="ic"><i class="bi bi-palette"></i></div><h3>Simple, clean design</h3><p>Good websites feel easy. I keep things tidy and focused on your goal.</p></div></div></div>
+      <div class="col-md-4 rv" data-a="up" style="--d:.2s"><div class="card tilt h-100"><div class="card-body"><div class="ic"><i class="bi bi-lightbulb"></i></div><h3>Always learning</h3><p>I keep practicing and picking up new tools so my work keeps getting better.</p></div></div></div>
+    </div>
+  </div></section>
+</div>
+
+<!-- ===== 3. EDUCATION ===== -->
+<div class="page" id="page-education" data-title="Education" hidden>
+  <div class="page-head"><div class="container"><div class="crumbs"><a href="#home">Home</a><span>/</span><a href="#about">About</a><span>/</span>Education</div><h1 class="rv in" data-a="up">Education &amp; learning</h1><p>Where I study and how I'm growing as a developer.</p></div></div>
+  <section class="block"><div class="container"><div class="row g-5">
+    <div class="col-lg-7">
+      <h2 class="h2 rv" data-a="up">Education</h2>
+      <div class="res-item rv" data-a="left"><span class="when">Present · 3rd year (2026)</span><h4>BS Software Engineering</h4><p class="text-soft mb-0">The Islamia University of Bahawalpur (IUB). Current student.</p></div>
+      <div class="res-item rv" data-a="left"><span class="when">School &amp; college</span><h4>Bloomfield School System</h4><p class="text-soft mb-0">Galiwal</p></div>
+      <div class="res-item rv" data-a="left"><span class="when">School</span><h4>Allama Iqbal School</h4></div>
+      <h2 class="h2 mt-5 rv" data-a="up">Training &amp; internship</h2>
+      <div class="res-item rv" data-a="left"><span class="when">Aug – Sep 2026</span><h4>Web Development Intern</h4><p class="text-soft mb-0">Zidio Development (Remote). Verified internship, Ref: ZIDIOcWVT8d.</p></div>
+      <div class="res-item rv" data-a="left"><span class="when">Web development training</span><h4>Code Thinker</h4><p class="text-soft mb-0">Specialized training in modern front-end development.</p></div>
+    </div>
+    <div class="col-lg-5"><div class="card tilt rv" data-a="right"><div class="card-body"><div class="ic"><i class="bi bi-mortarboard"></i></div><h3>Learning by building</h3><p>Alongside my software engineering degree I practice web development by building real pages with HTML, CSS, JavaScript and Bootstrap, and I keep my code on GitHub.</p><p class="mt-3"><a class="link-arrow" href="https://github.com/aqsaali480p-byte" target="_blank" rel="noopener">See my code on GitHub →</a></p></div></div></div>
+  </div></div></section>
+</div>
+
+<!-- ===== 4. SKILLS ===== -->
+<div class="page" id="page-skills" data-title="Skills" hidden>
+  <div class="page-head"><div class="container"><div class="crumbs"><a href="#home">Home</a><span>/</span><a href="#about">About</a><span>/</span>Skills</div><h1 class="rv in" data-a="up">Skills</h1><p>The tools and strengths I bring to a project.</p></div></div>
+  <section class="block"><div class="container">
+    <div class="row g-4">
+      <div class="col-md-6 rv" data-a="up"><div class="card tilt h-100"><div class="card-body"><div class="ic"><i class="bi bi-code-slash"></i></div><h3>Front-end</h3><div class="d-flex flex-wrap gap-2 mt-3"><span class="badge rounded-pill skill"><i class="bi bi-filetype-html me-1"></i>HTML5</span><span class="badge rounded-pill skill"><i class="bi bi-filetype-css me-1"></i>CSS3</span><span class="badge rounded-pill skill"><i class="bi bi-bootstrap me-1"></i>Bootstrap 5</span><span class="badge rounded-pill skill"><i class="bi bi-filetype-js me-1"></i>JavaScript (Learning)</span></div></div></div></div>
+      <div class="col-md-6 rv" data-a="up" style="--d:.1s"><div class="card tilt h-100"><div class="card-body"><div class="ic"><i class="bi bi-wrench-adjustable"></i></div><h3>Tools &amp; environment</h3><div class="d-flex flex-wrap gap-2 mt-3"><span class="badge rounded-pill skill"><i class="bi bi-code-square me-1"></i>VS Code</span><span class="badge rounded-pill skill"><i class="bi bi-github me-1"></i>Git &amp; GitHub</span><span class="badge rounded-pill skill"><i class="bi bi-phone me-1"></i>Responsive Web Design</span></div></div></div></div>
+    </div>
+    <p class="text-soft mt-4 mb-0">Want something I haven't listed? <a href="#contact">Ask me</a>, I like learning new things.</p>
+  </div></section>
+</div>
+
+<!-- ===== 5. SERVICES ===== -->
+<div class="page" id="page-services" data-title="Services" hidden>
+  <div class="page-head"><div class="container"><div class="crumbs"><a href="#home">Home</a><span>/</span>Services</div><h1 class="rv in" data-a="up">Services</h1><p>Freelance help for people who need a website.</p></div></div>
+  <section class="block"><div class="container">
+    <div class="row g-4">
+      <div class="col-md-6 rv" data-a="up"><div class="card hov tilt h-100"><div class="card-body"><div class="ic"><i class="bi bi-person-badge"></i></div><h3>Personal &amp; portfolio sites</h3><p>A site that shows who you are and what you do, with a link you can share anywhere.</p></div></div></div>
+      <div class="col-md-6 rv" data-a="up" style="--d:.1s"><div class="card hov tilt h-100"><div class="card-body"><div class="ic"><i class="bi bi-shop"></i></div><h3>Small business sites</h3><p>Clear pages for your services, hours and contact details, so customers can find you.</p></div></div></div>
+      <div class="col-md-6 rv" data-a="up"><div class="card hov tilt h-100"><div class="card-body"><div class="ic"><i class="bi bi-phone"></i></div><h3>Mobile-friendly design</h3><p>Layouts that look right and work well on phones, tablets and computers.</p></div></div></div>
+      <div class="col-md-6 rv" data-a="up" style="--d:.1s"><div class="card hov tilt h-100"><div class="card-body"><div class="ic"><i class="bi bi-tools"></i></div><h3>Fixes &amp; updates</h3><p>I can tidy up an existing site, fix problems and keep it fresh.</p></div></div></div>
+    </div>
+    <div class="d-flex flex-wrap gap-3 mt-5"><a class="btn btn-warm" href="#web-development">What's included</a><a class="btn btn-outline-warm" href="#process">How I work</a></div>
+  </div></section>
+</div>
+
+<!-- ===== 6. WEB DEVELOPMENT ===== -->
+<div class="page" id="page-web-development" data-title="Web development" hidden>
+  <div class="page-head"><div class="container"><div class="crumbs"><a href="#home">Home</a><span>/</span><a href="#services">Services</a><span>/</span>Web development</div><h1 class="rv in" data-a="up">Web development</h1><p>Websites built with clean, simple code.</p></div></div>
+  <section class="block"><div class="container"><div class="row g-5">
+    <div class="col-lg-6 rv" data-a="left"><h2 class="h2">What you get</h2><ul class="checks">
+      <li>A responsive layout that works on phones, tablets and computers</li><li>Clean, readable HTML5, CSS3 and JavaScript</li><li>Built with Bootstrap 5 for a solid, consistent look</li><li>Easy navigation so visitors find what they need</li><li>A contact section so people can reach you</li></ul></div>
+    <div class="col-lg-6 rv" data-a="right"><h2 class="h2">Tools I use</h2>
+      <div class="d-flex flex-wrap gap-2 mb-4"><span class="badge rounded-pill skill">HTML5</span><span class="badge rounded-pill skill">CSS3</span><span class="badge rounded-pill skill">Bootstrap 5</span><span class="badge rounded-pill skill">JavaScript (Learning)</span><span class="badge rounded-pill skill">VS Code</span><span class="badge rounded-pill skill">Git &amp; GitHub</span></div>
+      <div class="card"><div class="card-body"><h3>Not sure what you need?</h3><p>Tell me about your idea and I'll suggest a simple plan that fits your goal.</p><p class="mt-3"><a class="link-arrow" href="#contact">Talk to me →</a></p></div></div></div>
+  </div></div></section>
+</div>
+
+<!-- ===== 7. HOW I WORK ===== -->
+<div class="page" id="page-process" data-title="How I work" hidden>
+  <div class="page-head"><div class="container"><div class="crumbs"><a href="#home">Home</a><span>/</span><a href="#services">Services</a><span>/</span>How I work</div><h1 class="rv in" data-a="up">How I work</h1><p>A simple process from first message to finished website.</p></div></div>
+  <section class="block"><div class="container"><div class="row g-5">
+    <div class="col-lg-7"><ol class="steps">
+      <li class="rv" data-a="left"><h3>Let's talk</h3><p>You tell me about your idea, your goals and who the site is for.</p></li>
+      <li class="rv" data-a="left"><h3>Plan</h3><p>I suggest the pages and layout so we agree before I start building.</p></li>
+      <li class="rv" data-a="left"><h3>Design &amp; build</h3><p>I create your site with clean code and make sure it works on every screen size.</p></li>
+      <li class="rv" data-a="left"><h3>Review</h3><p>You look it over and tell me what to change. I fix things until you're happy.</p></li>
+      <li class="rv" data-a="left"><h3>Launch</h3><p>Your website goes live and I share the link with you.</p></li></ol></div>
+    <div class="col-lg-5"><div class="card tilt rv" data-a="right"><div class="card-body"><div class="ic"><i class="bi bi-person-check"></i></div><h3>Working with me</h3><p class="mb-3">You deal with me directly, with no middleman, and I keep you updated at every step.</p><h4 class="h5 mb-2">What I'll need from you</h4><ul class="checks"><li>A short description of your idea or business</li><li>Any text, photos or logo you want on the site</li><li>Examples of websites you like</li></ul></div></div></div>
+  </div></div></section>
+</div>
+
+<!-- ===== 8. PROJECTS ===== -->
+<div class="page" id="page-projects" data-title="Projects" hidden>
+  <div class="page-head"><div class="container"><div class="crumbs"><a href="#home">Home</a><span>/</span>Projects</div><h1 class="rv in" data-a="up">Projects</h1><p>A few things I've worked on. Tap a project to see more.</p></div></div>
+  <section class="block"><div class="container">
+    <div class="filters" id="filters"><button class="fbtn on" data-f="all" type="button">All</button><button class="fbtn" data-f="web" type="button">Websites</button><button class="fbtn" data-f="app" type="button">Apps</button><button class="fbtn" data-f="business" type="button">Business</button></div>
+    <div class="row g-4" id="pgrid"><div class="col-md-6 col-lg-4 pcol" data-cat="web"><a class="proj rv" data-a="up" style="--d:0.0s" href="#project-arsha"><div class="card hov tilt"><div class="shot"><img src="img/arsha.svg" alt="ARSHA – Business Solutions preview" loading="lazy"><div class="over">View project <i class="bi bi-arrow-right ms-2"></i></div></div><div class="card-body"><span class="tag">Live website</span><h3>ARSHA – Business Solutions</h3><p>A business solutions website built with Bootstrap 5, live on the web.</p></div></div></a></div><div class="col-md-6 col-lg-4 pcol" data-cat="app"><a class="proj rv" data-a="up" style="--d:0.08s" href="#project-kisan-direct"><div class="card hov tilt"><div class="shot"><img src="img/kisan.svg" alt="Kisan Direct App preview" loading="lazy"><div class="over">View project <i class="bi bi-arrow-right ms-2"></i></div></div><div class="card-body"><span class="tag">App</span><h3>Kisan Direct App</h3><p>An app that connects farmers directly with buyers.</p></div></div></a></div><div class="col-md-6 col-lg-4 pcol" data-cat="web"><a class="proj rv" data-a="up" style="--d:0.16s" href="#project-aqsa-store"><div class="card hov tilt"><div class="shot"><img src="img/store.svg" alt="Aqsa Store preview" loading="lazy"><div class="over">View project <i class="bi bi-arrow-right ms-2"></i></div></div><div class="card-body"><span class="tag">Online store</span><h3>Aqsa Store</h3><p>An online store website that shows products clearly and is easy to browse.</p></div></div></a></div><div class="col-md-6 col-lg-4 pcol" data-cat="business"><a class="proj rv" data-a="up" style="--d:0.24s" href="#project-zulfiqar-tube-well"><div class="card hov tilt"><div class="shot"><img src="img/tubewell.svg" alt="Zulfiqar Ali Tube Well Boring preview" loading="lazy"><div class="over">View project <i class="bi bi-arrow-right ms-2"></i></div></div><div class="card-body"><span class="tag">Business</span><h3>Zulfiqar Ali Tube Well Boring</h3><p>A business website for a tube well boring business, with clear details and contact.</p></div></div></a></div><div class="col-md-6 col-lg-4 pcol" data-cat="web"><a class="proj rv" data-a="up" style="--d:0.32s" href="#project-zara-collection"><div class="card hov tilt"><div class="shot"><img src="img/zara.svg" alt="Zara Collection preview" loading="lazy"><div class="over">View project <i class="bi bi-arrow-right ms-2"></i></div></div><div class="card-body"><span class="tag">Collection</span><h3>Zara Collection</h3><p>A collection website that shows the range in a neat, attractive layout.</p></div></div></a></div></div>
+    <p class="mt-5 mb-0">See my code on <a href="https://github.com/aqsaali480p-byte" target="_blank" rel="noopener">GitHub</a>, or open the live <a href="https://aqsaaligw-del.github.io/arsha/" target="_blank" rel="noopener">ARSHA website</a>.</p>
+  </div></section>
+</div>
+
+<!-- ===== PROJECT: ARSHA – Business Solutions ===== -->
+<div class="page" id="page-project-arsha" data-title="ARSHA" hidden>
+  <div class="page-head"><div class="container">
+    <div class="crumbs"><a href="#home">Home</a><span>/</span><a href="#projects">Projects</a><span>/</span>ARSHA</div>
+    <h1>ARSHA – Business Solutions</h1><p>A business solutions website built with Bootstrap 5, live on the web.</p>
+  </div></div>
+  <section class="block"><div class="container"><div class="row g-5">
+    <div class="col-lg-7">
+      <div class="mock rv" data-a="zoom"><div class="bar"><i></i><i></i><i></i></div><img src="img/arsha.svg" alt="ARSHA – Business Solutions preview"></div>
+      <h2 class="h2 mt-5 rv" data-a="up">Overview</h2><p class="rv" data-a="up">A business website that presents a company's services in a clean, professional layout.</p>
+      <h2 class="h2 mt-4 rv" data-a="up">What I did</h2><p class="rv" data-a="up">I built it with HTML5, CSS3, Bootstrap 5 and JavaScript and published it live, so anyone can open it with a link.</p>
+      <h2 class="h2 mt-4 rv" data-a="up">Result</h2><p class="rv" data-a="up">A responsive business website that works on phones and computers.</p>
+    </div>
+    <div class="col-lg-5"><div class="card rv" data-a="right"><div class="card-body">
+      <h3>Project details</h3>
+      <p class="mb-1"><strong>Type:</strong> Business website</p><p class="mb-3"><strong>My role:</strong> Web developer</p>
+      <p class="mb-2"><strong>Tools:</strong></p><div class="d-flex flex-wrap gap-2 mb-4"><span class="badge rounded-pill skill">HTML5</span><span class="badge rounded-pill skill">CSS3</span><span class="badge rounded-pill skill">Bootstrap 5</span><span class="badge rounded-pill skill">JavaScript</span></div>
+      <a class="btn btn-warm w-100 mb-2" href="https://aqsaaligw-del.github.io/arsha/" target="_blank" rel="noopener"><i class="bi bi-box-arrow-up-right me-1"></i> View live site</a><a class="btn btn-outline-warm w-100 mb-2" href="https://github.com/aqsaaligw-del/arsha" target="_blank" rel="noopener"><i class="bi bi-github me-1"></i> View code</a>
+    </div></div></div>
+  </div>
+  <div class="d-flex justify-content-between mt-5 flex-wrap gap-2"><a class="link-arrow" href="#projects">← All projects</a><a class="link-arrow" href="#project-kisan-direct">Next: Kisan Direct App →</a></div></div></section>
+</div>
+<!-- ===== PROJECT: Kisan Direct App ===== -->
+<div class="page" id="page-project-kisan-direct" data-title="Kisan Direct App" hidden>
+  <div class="page-head"><div class="container">
+    <div class="crumbs"><a href="#home">Home</a><span>/</span><a href="#projects">Projects</a><span>/</span>Kisan Direct App</div>
+    <h1>Kisan Direct App</h1><p>An app that connects farmers directly with buyers.</p>
+  </div></div>
+  <section class="block"><div class="container"><div class="row g-5">
+    <div class="col-lg-7">
+      <div class="mock rv" data-a="zoom"><div class="bar"><i></i><i></i><i></i></div><img src="img/kisan.svg" alt="Kisan Direct App preview"></div>
+      <h2 class="h2 mt-5 rv" data-a="up">Overview</h2><p class="rv" data-a="up">Kisan Direct is an app that connects farmers (kisan) directly with buyers, so farmers can offer their produce and buyers can find and order it easily.</p>
+      <h2 class="h2 mt-4 rv" data-a="up">What I did</h2><p class="rv" data-a="up">I designed and built the user interface with a simple, clear layout that is easy for farmers and buyers to use.</p>
+      <h2 class="h2 mt-4 rv" data-a="up">Result</h2><p class="rv" data-a="up">A clean, easy-to-use app experience built around farmers and buyers.</p>
+    </div>
+    <div class="col-lg-5"><div class="card rv" data-a="right"><div class="card-body">
+      <h3>Project details</h3>
+      <p class="mb-1"><strong>Type:</strong> App</p><p class="mb-3"><strong>My role:</strong> Web developer</p>
+      <p class="mb-2"><strong>Tools:</strong></p><div class="d-flex flex-wrap gap-2 mb-4"><span class="badge rounded-pill skill">HTML5</span><span class="badge rounded-pill skill">CSS3</span><span class="badge rounded-pill skill">JavaScript</span><span class="badge rounded-pill skill">Bootstrap 5</span></div>
+      <a class="btn btn-warm w-100 mb-2" href="https://github.com/aqsaali480p-byte" target="_blank" rel="noopener"><i class="bi bi-github me-1"></i> See my GitHub</a>
+    </div></div></div>
+  </div>
+  <div class="d-flex justify-content-between mt-5 flex-wrap gap-2"><a class="link-arrow" href="#project-arsha">← ARSHA</a><a class="link-arrow" href="#project-aqsa-store">Next: Aqsa Store →</a></div></div></section>
+</div>
+<!-- ===== PROJECT: Aqsa Store ===== -->
+<div class="page" id="page-project-aqsa-store" data-title="Aqsa Store" hidden>
+  <div class="page-head"><div class="container">
+    <div class="crumbs"><a href="#home">Home</a><span>/</span><a href="#projects">Projects</a><span>/</span>Aqsa Store</div>
+    <h1>Aqsa Store</h1><p>An online store website that shows products clearly and is easy to browse.</p>
+  </div></div>
+  <section class="block"><div class="container"><div class="row g-5">
+    <div class="col-lg-7">
+      <div class="mock rv" data-a="zoom"><div class="bar"><i></i><i></i><i></i></div><img src="img/store.svg" alt="Aqsa Store preview"></div>
+      <h2 class="h2 mt-5 rv" data-a="up">Overview</h2><p class="rv" data-a="up">A store website for Aqsa Store, made to show the shop's products clearly and make it easy for customers to browse and get in touch.</p>
+      <h2 class="h2 mt-4 rv" data-a="up">What I did</h2><p class="rv" data-a="up">I designed the layout, built the pages and made sure the store looks good and works smoothly on phones and computers.</p>
+      <h2 class="h2 mt-4 rv" data-a="up">Result</h2><p class="rv" data-a="up">A clean, mobile-friendly store website that customers can visit and share.</p>
+    </div>
+    <div class="col-lg-5"><div class="card rv" data-a="right"><div class="card-body">
+      <h3>Project details</h3>
+      <p class="mb-1"><strong>Type:</strong> Online store</p><p class="mb-3"><strong>My role:</strong> Web developer</p>
+      <p class="mb-2"><strong>Tools:</strong></p><div class="d-flex flex-wrap gap-2 mb-4"><span class="badge rounded-pill skill">HTML5</span><span class="badge rounded-pill skill">CSS3</span><span class="badge rounded-pill skill">Bootstrap 5</span><span class="badge rounded-pill skill">JavaScript</span></div>
+      <a class="btn btn-warm w-100 mb-2" href="https://github.com/aqsaali480p-byte" target="_blank" rel="noopener"><i class="bi bi-github me-1"></i> See my GitHub</a>
+    </div></div></div>
+  </div>
+  <div class="d-flex justify-content-between mt-5 flex-wrap gap-2"><a class="link-arrow" href="#project-kisan-direct">← Kisan Direct App</a><a class="link-arrow" href="#project-zulfiqar-tube-well">Next: Zulfiqar Ali Tube Well →</a></div></div></section>
+</div>
+<!-- ===== PROJECT: Zulfiqar Ali Tube Well Boring ===== -->
+<div class="page" id="page-project-zulfiqar-tube-well" data-title="Zulfiqar Ali Tube Well" hidden>
+  <div class="page-head"><div class="container">
+    <div class="crumbs"><a href="#home">Home</a><span>/</span><a href="#projects">Projects</a><span>/</span>Zulfiqar Ali Tube Well</div>
+    <h1>Zulfiqar Ali Tube Well Boring</h1><p>A business website for a tube well boring business, with clear details and contact.</p>
+  </div></div>
+  <section class="block"><div class="container"><div class="row g-5">
+    <div class="col-lg-7">
+      <div class="mock rv" data-a="zoom"><div class="bar"><i></i><i></i><i></i></div><img src="img/tubewell.svg" alt="Zulfiqar Ali Tube Well Boring preview"></div>
+      <h2 class="h2 mt-5 rv" data-a="up">Overview</h2><p class="rv" data-a="up">A business website for Zulfiqar Ali Tube Well Boring, so customers can learn about the business and contact it easily.</p>
+      <h2 class="h2 mt-4 rv" data-a="up">What I did</h2><p class="rv" data-a="up">I built a simple, clear site with the business details and contact information placed where visitors can find them quickly.</p>
+      <h2 class="h2 mt-4 rv" data-a="up">Result</h2><p class="rv" data-a="up">A professional online presence for the business that works on any device.</p>
+    </div>
+    <div class="col-lg-5"><div class="card rv" data-a="right"><div class="card-body">
+      <h3>Project details</h3>
+      <p class="mb-1"><strong>Type:</strong> Business website</p><p class="mb-3"><strong>My role:</strong> Web developer</p>
+      <p class="mb-2"><strong>Tools:</strong></p><div class="d-flex flex-wrap gap-2 mb-4"><span class="badge rounded-pill skill">HTML5</span><span class="badge rounded-pill skill">CSS3</span><span class="badge rounded-pill skill">Bootstrap 5</span></div>
+      <a class="btn btn-warm w-100 mb-2" href="https://github.com/aqsaali480p-byte" target="_blank" rel="noopener"><i class="bi bi-github me-1"></i> See my GitHub</a>
+    </div></div></div>
+  </div>
+  <div class="d-flex justify-content-between mt-5 flex-wrap gap-2"><a class="link-arrow" href="#project-aqsa-store">← Aqsa Store</a><a class="link-arrow" href="#project-zara-collection">Next: Zara Collection →</a></div></div></section>
+</div>
+<!-- ===== PROJECT: Zara Collection ===== -->
+<div class="page" id="page-project-zara-collection" data-title="Zara Collection" hidden>
+  <div class="page-head"><div class="container">
+    <div class="crumbs"><a href="#home">Home</a><span>/</span><a href="#projects">Projects</a><span>/</span>Zara Collection</div>
+    <h1>Zara Collection</h1><p>A collection website that shows the range in a neat, attractive layout.</p>
+  </div></div>
+  <section class="block"><div class="container"><div class="row g-5">
+    <div class="col-lg-7">
+      <div class="mock rv" data-a="zoom"><div class="bar"><i></i><i></i><i></i></div><img src="img/zara.svg" alt="Zara Collection preview"></div>
+      <h2 class="h2 mt-5 rv" data-a="up">Overview</h2><p class="rv" data-a="up">A collection website for Zara Collection that presents its range in a neat, attractive layout.</p>
+      <h2 class="h2 mt-4 rv" data-a="up">What I did</h2><p class="rv" data-a="up">I created a gallery-style layout to show off the collection, and kept the site fast and mobile-friendly.</p>
+      <h2 class="h2 mt-4 rv" data-a="up">Result</h2><p class="rv" data-a="up">A stylish website that shows the collection clearly and is easy to browse.</p>
+    </div>
+    <div class="col-lg-5"><div class="card rv" data-a="right"><div class="card-body">
+      <h3>Project details</h3>
+      <p class="mb-1"><strong>Type:</strong> Collection website</p><p class="mb-3"><strong>My role:</strong> Web developer</p>
+      <p class="mb-2"><strong>Tools:</strong></p><div class="d-flex flex-wrap gap-2 mb-4"><span class="badge rounded-pill skill">HTML5</span><span class="badge rounded-pill skill">CSS3</span><span class="badge rounded-pill skill">Bootstrap 5</span></div>
+      <a class="btn btn-warm w-100 mb-2" href="https://github.com/aqsaali480p-byte" target="_blank" rel="noopener"><i class="bi bi-github me-1"></i> See my GitHub</a>
+    </div></div></div>
+  </div>
+  <div class="d-flex justify-content-between mt-5 flex-wrap gap-2"><a class="link-arrow" href="#project-zulfiqar-tube-well">← Zulfiqar Ali Tube Well</a><a class="link-arrow" href="#projects">All projects →</a></div></div></section>
+</div>
+
+<!-- ===== 14. RESUME ===== -->
+<div class="page" id="page-resume" data-title="Resume" hidden>
+  <div class="page-head"><div class="container"><div class="crumbs"><a href="#home">Home</a><span>/</span>Resume</div><h1 class="rv in" data-a="up">Resume</h1><p>A quick overview of my background.</p></div></div>
+  <section class="block"><div class="container"><div class="row g-5">
+    <div class="col-lg-8">
+      <h2 class="h2 rv" data-a="up">Summary</h2>
+      <p class="rv" data-a="up">Third-year BS Software Engineering student at IUB and freelance web developer who builds responsive websites with HTML5, CSS3, Bootstrap 5 and JavaScript. Completed a web development internship with Zidio Development.</p>
+      <h2 class="h2 mt-5 rv" data-a="up">Experience</h2>
+      <div class="res-item rv" data-a="left"><span class="when">Present</span><h4>Freelance Web Developer</h4><p class="text-soft mb-0">Building websites for people and small businesses.</p></div>
+      <div class="res-item rv" data-a="left"><span class="when">Aug – Sep 2026</span><h4>Web Development Intern</h4><p class="text-soft mb-0">Zidio Development (Remote). Verified internship, Ref: ZIDIOcWVT8d.</p></div>
+      <h2 class="h2 mt-5 rv" data-a="up">Training</h2>
+      <div class="res-item rv" data-a="left"><span class="when">Web development training</span><h4>Code Thinker</h4><p class="text-soft mb-0">Specialized training in modern front-end development.</p></div>
+      <h2 class="h2 mt-5 rv" data-a="up">Education</h2>
+      <div class="res-item rv" data-a="left"><span class="when">Present · 3rd year (2026)</span><h4>BS Software Engineering</h4><p class="text-soft mb-0">The Islamia University of Bahawalpur (IUB). Current student.</p></div>
+      <div class="res-item rv" data-a="left"><span class="when">School &amp; college</span><h4>Bloomfield School System</h4><p class="text-soft mb-0">Galiwal</p></div>
+      <div class="res-item rv" data-a="left"><span class="when">School</span><h4>Allama Iqbal School</h4></div>
+    </div>
+    <div class="col-lg-4"><div class="card rv" data-a="right"><div class="card-body"><h3>Skills</h3>
+      <div class="d-flex flex-wrap gap-2 mb-4"><span class="badge rounded-pill skill">HTML5</span><span class="badge rounded-pill skill">CSS3</span><span class="badge rounded-pill skill">Bootstrap 5</span><span class="badge rounded-pill skill">JavaScript (Learning)</span><span class="badge rounded-pill skill">VS Code</span><span class="badge rounded-pill skill">Git &amp; GitHub</span><span class="badge rounded-pill skill">Responsive Web Design</span></div>
+      <h3>Contact</h3><p class="mb-1">aqsaali380p@gmail.com</p><p class="mb-0"><a href="https://www.linkedin.com/in/aqsa-ali-ba0b52363/" target="_blank" rel="noopener">LinkedIn</a> · <a href="https://github.com/aqsaali480p-byte" target="_blank" rel="noopener">GitHub</a></p></div></div></div>
+  </div></div></section>
+</div>
+
+<!-- ===== 15. FAQ ===== -->
+<div class="page" id="page-faq" data-title="FAQ" hidden>
+  <div class="page-head"><div class="container"><div class="crumbs"><a href="#home">Home</a><span>/</span><a href="#services">Services</a><span>/</span>FAQ</div><h1 class="rv in" data-a="up">Questions &amp; answers</h1><p>Things people often ask before starting a project.</p></div></div>
+  <section class="block"><div class="container"><div class="row"><div class="col-lg-8">
+    <div class="accordion" id="faqList">
+      <div class="accordion-item"><h2 class="accordion-header"><button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#q1">What kind of websites do you build?</button></h2><div id="q1" class="accordion-collapse collapse show" data-bs-parent="#faqList"><div class="accordion-body">Portfolio sites, small business sites and simple multi-page websites, all built to work on phones and computers.</div></div></div>
+      <div class="accordion-item"><h2 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#q2">How long will my website take?</button></h2><div id="q2" class="accordion-collapse collapse" data-bs-parent="#faqList"><div class="accordion-body">It depends on the size of the site. After we talk, I'll give you an honest estimate.</div></div></div>
+      <div class="accordion-item"><h2 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#q3">How much does it cost?</button></h2><div id="q3" class="accordion-collapse collapse" data-bs-parent="#faqList"><div class="accordion-body">Each project is different, so I give a clear quote once I know what you need.</div></div></div>
+      <div class="accordion-item"><h2 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#q4">Can you fix or update my existing website?</button></h2><div id="q4" class="accordion-collapse collapse" data-bs-parent="#faqList"><div class="accordion-body">Yes. Send me the link and tell me what you'd like changed.</div></div></div>
+      <div class="accordion-item"><h2 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#q5">How do we communicate?</button></h2><div id="q5" class="accordion-collapse collapse" data-bs-parent="#faqList"><div class="accordion-body">By email or LinkedIn, whichever is easiest for you. I'll keep you updated at each step.</div></div></div>
+    </div>
+    <p class="mt-4">Still have a question? <a href="#contact">Send me a message</a>.</p>
+  </div></div></div></section>
+</div>
+
+<!-- ===== 16. CONTACT ===== -->
+<div class="page" id="page-contact" data-title="Contact" hidden>
+  <div class="page-head"><div class="container"><div class="crumbs"><a href="#home">Home</a><span>/</span>Contact</div><h1 class="rv in" data-a="up">Let's work together</h1><p>Have a website idea or a project in mind? I'd love to hear about it.</p></div></div>
+  <section class="block"><div class="container"><div class="row g-5">
+    <div class="col-lg-5">
+      <div class="card mb-3 rv" data-a="left"><div class="card-body"><div class="contact-link"><div class="ic"><i class="bi bi-envelope"></i></div><div><small>Email</small><strong>aqsaali380p@gmail.com</strong> <button type="button" class="copy-btn copy-email">Copy</button></div></div></div></div>
+      <div class="card mb-3 rv" data-a="left" style="--d:.1s"><div class="card-body"><a class="contact-link" href="https://www.linkedin.com/in/aqsa-ali-ba0b52363/" target="_blank" rel="noopener"><div class="ic"><i class="bi bi-linkedin"></i></div><div><small>LinkedIn</small><strong>Aqsa Ali</strong></div></a></div></div>
+      <div class="card rv" data-a="left" style="--d:.2s"><div class="card-body"><a class="contact-link" href="https://github.com/aqsaali480p-byte" target="_blank" rel="noopener"><div class="ic"><i class="bi bi-github"></i></div><div><small>GitHub</small><strong>aqsaali480p-byte</strong></div></a></div></div>
+    </div>
+    <div class="col-lg-7"><div class="card rv" data-a="right"><div class="card-body">
+      <h3>Send me a message</h3>
+      <form id="contact-form" class="mt-3"><div class="row g-3">
+        <div class="col-md-6"><label class="form-label" for="f-name">Your name</label><input class="form-control" id="f-name" name="name" required></div>
+        <div class="col-md-6"><label class="form-label" for="f-email">Your email</label><input class="form-control" id="f-email" name="email" type="email" required></div>
+        <div class="col-12"><label class="form-label" for="f-topic">What do you need?</label><select class="form-select" id="f-topic" name="topic"><option>New website</option><option>Website fixes or updates</option><option>A question</option><option>Something else</option></select></div>
+        <div class="col-12"><label class="form-label" for="f-msg">Message</label><textarea class="form-control" id="f-msg" name="message" rows="5" required></textarea></div>
+        <div class="col-12"><button class="btn btn-warm" type="submit">Prepare my message</button></div>
+      </div></form>
+      <div id="prepared" class="mt-4" hidden>
+        <p class="mb-2"><strong>Your message is ready.</strong> Tap the button to open your email app, or copy the text and send it to me yourself.</p>
+        <textarea id="prepared-text" class="form-control mb-3" rows="7" readonly></textarea>
+        <a id="open-mail" class="btn btn-warm me-2" href="#contact">Open my email app</a><button id="copy-msg" type="button" class="btn btn-outline-warm">Copy message</button>
+      </div>
+    </div></div></div>
+  </div></div></section>
+</div>
+
+</main>
+
+<footer>
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-lg-4"><h4>Aqsa Ali</h4><p class="text-soft">Student, web developer and freelancer building clean, useful websites.</p>
+        <div class="socials"><a href="https://github.com/aqsaali480p-byte" target="_blank" rel="noopener" aria-label="GitHub"><i class="bi bi-github"></i></a><a href="https://www.linkedin.com/in/aqsa-ali-ba0b52363/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a></div></div>
+      <div class="col-6 col-lg-2"><h4>About</h4><ul><li><a href="#about">About me</a></li><li><a href="#education">Education</a></li><li><a href="#skills">Skills</a></li><li><a href="#resume">Resume</a></li></ul></div>
+      <div class="col-6 col-lg-3"><h4>Services</h4><ul><li><a href="#services">All services</a></li><li><a href="#web-development">Web development</a></li><li><a href="#process">How I work</a></li><li><a href="#faq">FAQ</a></li></ul></div>
+      <div class="col-6 col-lg-3"><h4>Work</h4><ul><li><a href="#projects">All projects</a></li><li><a href="#project-arsha">ARSHA</a></li><li><a href="#project-kisan-direct">Kisan Direct App</a></li><li><a href="#project-aqsa-store">Aqsa Store</a></li><li><a href="#project-zulfiqar-tube-well">Zulfiqar Ali Tube Well</a></li><li><a href="#project-zara-collection">Zara Collection</a></li><li><a href="#contact">Contact</a></li></ul></div>
+    </div>
+    <div class="copy">© <span id="yr">2026</span> Aqsa Ali. All rights reserved.</div>
+  </div>
+</footer>
+
+<button id="totop" type="button" aria-label="Back to top"><i class="bi bi-arrow-up"></i></button>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/js/bootstrap.bundle.min.js"></script>
+<script src="js/script.js"></script>
+</body>
+</html>
